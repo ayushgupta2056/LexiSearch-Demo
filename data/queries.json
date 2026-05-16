@@ -1,0 +1,14 @@
+[
+  {"query_id":"Q01","query":"bm25 term frequency document length normalization"},
+  {"query_id":"Q02","query":"inverted index compression skip pointers"},
+  {"query_id":"Q03","query":"query expansion pseudo relevance feedback"},
+  {"query_id":"Q04","query":"page rank link analysis spam"},
+  {"query_id":"Q05","query":"semantic dense vector retrieval scientific abstracts"},
+  {"query_id":"Q06","query":"mean average precision ndcg ranked retrieval evaluation"},
+  {"query_id":"Q07","query":"crawler duplicate pages freshness news"},
+  {"query_id":"Q08","query":"personalized search privacy fairness query logs"},
+  {"query_id":"Q09","query":"ecommerce product search faceted ranking"},
+  {"query_id":"Q10","query":"medical literature retrieval query expansion clinical evidence"},
+  {"query_id":"Q11","query":"code search identifiers bug reports semantic retrieval"},
+  {"query_id":"Q12","query":"autocomplete query suggestions log analysis"}
+]

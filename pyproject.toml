@@ -1,0 +1,9 @@
+[project]
+name = "lexisearch"
+version = "1.0.0"
+description = "Explainable hybrid search engine final project"
+authors = [{name = "Ayush Gupta", email = ""}]
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

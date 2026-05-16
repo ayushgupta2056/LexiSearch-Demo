@@ -1,0 +1,6 @@
+method,precision_at_5,recall_at_10,map,mrr,ndcg_at_10
+Boolean OR count,0.5,0.9583,0.802,1.0,0.9364
+TF-IDF cosine,0.5333,0.9583,0.8366,1.0,0.9487
+BM25,0.5167,0.9306,0.8384,1.0,0.9448
+Hybrid BM25+TF-IDF,0.5333,0.9306,0.8394,1.0,0.9472
+Hybrid + PRF,0.5333,0.9306,0.8436,1.0,0.9474
